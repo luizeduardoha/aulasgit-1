@@ -1,0 +1,51 @@
+/* ... (mantenha o @import e o body do código anterior) ... */
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Inter', sans-serif;
+}
+
+/* Criando um container para segurar tudo junto */
+.container {
+    background: rgba(255, 255, 255, 0.1); /* Branco com transparência */
+    backdrop-filter: blur(15px); /* Efeito de vidro embaçado */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+}
+
+h1 {
+    color: #fff;
+    margin-top: 0;
+    font-size: 2.5rem;
+}
+
+p {
+    color: #eee;
+    margin-bottom: 30px;
+}
+
+a {
+    /* Mantenha o estilo do botão anterior */
+    display: inline-block;
+    padding: 12px 25px;
+    background: #fff;
+    color: #764ba2;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    transform: scale(1.05);
+}
